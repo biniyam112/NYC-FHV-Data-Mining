@@ -1,0 +1,7 @@
+{
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.shp": "default",
+    "file:/**/*.parquet": "jupyter-data-wrangler"
+  }
+}
