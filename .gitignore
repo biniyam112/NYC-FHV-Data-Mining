@@ -1,6 +1,8 @@
 # Parquet data files
 *.parquet
-dataset/*.parquet
+datasets/*.parquet
+*.csv
+datasets/*.csv
 
 # Python
 __pycache__/
